@@ -299,14 +299,14 @@ S.append(("Executive summary", p("This plan shows how I would step into the mate
 
 S.append(("The role and how this plan responds", p("The eight key responsibilities in the job description, and where each one is covered.")
  + table(["Your responsibility", "How I would deliver it", "Section"], [
-    ["Partner with Back and Middle Office hiring managers on requirements and strategy", "Structured intake and a clear recommendation on the best route to hire", "05, 06"],
-    ["Own the end-to-end lifecycle, from approvals to pre-employment", "A documented process from vacancy approval and job description to offer and checks", "08, 09"],
-    ["Source directly through LinkedIn, careers sites and other channels", "Direct sourcing plan and pipelines for specialist and recurring roles", "07"],
-    ["Screen, interview and give objective recommendations and market insight", "Scorecards, competency interviews and written recommendations", "08"],
-    ["Manage vacancies and candidates accurately in Pinpoint", "Same-day updates and a simple weekly report", "14"],
-    ["Own Graduate and Internship recruitment and programme coordination", "Annual calendar, attraction, assessment, onboarding, placements and rotations", "10–13"],
-    ["Build strong relationships with candidates, managers and HR partners", "Agreed service levels and regular updates", "06, 15"],
-    ["Use data to improve sourcing, process and candidate experience", "Funnel and source data reviewed monthly, with one improvement at a time", "14, 16"],
+    ["Partner with Back and Middle Office hiring managers on requirements and strategy", "Structured intake and a clear recommendation on the best route to hire", "06, 07"],
+    ["Own the end-to-end lifecycle, from approvals to pre-employment", "A documented process from vacancy approval and job description to offer and checks", "09, 10"],
+    ["Source directly through LinkedIn, careers sites and other channels", "Direct sourcing plan and pipelines for specialist and recurring roles", "08"],
+    ["Screen, interview and give objective recommendations and market insight", "Scorecards, competency interviews and written recommendations", "09"],
+    ["Manage vacancies and candidates accurately in Pinpoint", "Same-day updates and a simple weekly report", "15"],
+    ["Own Graduate and Internship recruitment and programme coordination", "Annual calendar, attraction, assessment, onboarding, placements and rotations", "11–14"],
+    ["Build strong relationships with candidates, managers and HR partners", "Agreed service levels and regular updates", "07, 16"],
+    ["Use data to improve sourcing, process and candidate experience", "Funnel and source data reviewed monthly, with one improvement at a time", "15, 17"],
  ])))
 
 S.append(("Who Petroineos and PetroChina International London are", p("Petroineos Trading Limited was established in 2011 as a joint venture between PetroChina International (London), the international trading arm of PetroChina, and INEOS. It combines PetroChina's global trading and supply reach with INEOS's refining, manufacturing and energy expertise. Trading is carried out by three divisions: Crude, Refined Products and Low Carbon Solutions.")
@@ -344,7 +344,7 @@ S.append(("Back and Middle Office hiring map", p("The functions in scope, what g
  ])
  + note("Every approach is checked against Petroineos's own rules on approaching other organisations, and handled with full confidentiality.")))
 
-S.append(("Hiring manager partnership", p("Every vacancy starts with a short, structured intake so the hiring manager and I agree what good looks like before anything goes live.")
+S.append(("Intake and route to hire", p("Every vacancy starts with a short, structured intake so the hiring manager and I agree what good looks like before anything goes live.")
  + table(["Intake topic", "What we agree"], [
     ["Purpose", "Why the role exists, what success looks like at 6 and 12 months"],
     ["Must-haves", "Two or three essentials, separated from nice-to-haves"],
@@ -359,6 +359,27 @@ S.append(("Hiring manager partnership", p("Every vacancy starts with a short, st
     ["Agency (only by exception)", "Rare, urgent or confidential roles, agreed with the Lead Resourcing Partner"],
  ])
  + note("Constructive challenge: if a brief or salary will not attract the right people, I bring market evidence and a recommendation, not just an opinion.")))
+
+S.append(("Partnering and advising hiring managers", p("Beyond intake, I would act as a day-to-day talent partner to each hiring manager: keeping them informed, giving honest advice and making the process easy for busy teams on and around the trading floor.")
+ + table(["Rhythm", "What I do with each hiring manager"], [
+    ["Daily", "Quick updates on new applicants, interviews booked and anything that needs a decision"],
+    ["Weekly", "Short pipeline review: candidates by stage, feedback outstanding, risks and next steps"],
+    ["After every interview", "Feedback gathered within 24 hours and shared with candidates promptly"],
+    ["Monthly", "Market update on salaries, availability and competitor hiring for their function"],
+ ])
+ + table(["Where I advise", "Example"], [
+    ["Role design", "Whether a role should be pitched at analyst or manager level, based on the talent market"],
+    ["Salary and offers", "Benchmarks against trading houses, energy majors and banks so offers land first time"],
+    ["Interview process", "Fewer, better-structured stages, with clear scorecards and a named decision owner"],
+    ["Candidate selection", "An objective view of each finalist's strengths and risks, not just a CV forward"],
+    ["Speed", "Where delays are losing good candidates, and how to fix them"],
+ ])
+ + cards([
+    ("Constructive challenge", "If a brief is too narrow or a salary will not attract the right people, I say so early, with market evidence and a practical alternative."),
+    ("Trusted partner", "I have been a long-term hiring partner to senior managers at organisations such as Siemens, GE Power and BP, and I bring the same approach in-house."),
+    ("Working with HR", "I keep HR Business Partners and the Lead Resourcing Partner informed, so hiring decisions fit wider workforce plans."),
+    ("Easy to work with", "Clear updates, no surprises and a process that respects hiring managers' time."),
+ ], "two")))
 
 S.append(("Direct sourcing plan", flow(["Map the market", "Build target lists", "Approach personally", "Screen", "Shortlist", "Nurture for next time"])
  + table(["Channel", "How I would use it"], [
